@@ -1,0 +1,22 @@
+{
+  "nombre": "Falda blanca con cinturón (0482)",
+  "precio": 29990,
+  "foto": "/img/productos/IMG_3901.webp",
+  "fotos": [
+    "/img/productos/IMG_3902.webp",
+    "/img/productos/IMG_3904.webp",
+    "/img/productos/IMG_3903.webp",
+    "/img/productos/IMG_3905.webp",
+    "/img/productos/IMG_3906.webp"
+  ],
+  "descripcion": "Falda blanca con cinturón 🤍\n• Tiro alto\n• Tela elásticada premium\n• Calce push up con bolsillos tapetes que ayudan a realzar los glúteos",
+  "tallas": [
+    "36",
+    "38",
+    "40"
+  ],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
