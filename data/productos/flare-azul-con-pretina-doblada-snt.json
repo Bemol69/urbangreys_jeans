@@ -1,0 +1,23 @@
+{
+  "nombre": "Flare azul con pretina doblada Snt",
+  "precio": 32990,
+  "foto": "/img/productos/IMG_3765.webp",
+  "fotos": [
+    "/img/productos/IMG_3767.webp",
+    "/img/productos/IMG_3768.webp",
+    "/img/productos/IMG_3772.webp",
+    "/img/productos/IMG_3771.webp",
+    "/img/productos/IMG_3770.webp",
+    "/img/productos/IMG_3769.webp"
+  ],
+  "descripcion": "Flare azul con pretina doblada 🤍\n• Tiro alto\n• Tela elásticada premium\n• Calce full push up\n• Diseño de pretina doblada un detalle en tendencia que le da personalidad y estilo",
+  "tallas": [
+    "36",
+    "40",
+    "42"
+  ],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
