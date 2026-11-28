@@ -1,0 +1,25 @@
+{
+  "nombre": "Falda celeste con cinturón (Diva)",
+  "precio": 29990,
+  "foto": "/img/productos/IMG_3908.webp",
+  "fotos": [
+    "/img/productos/IMG_3909.webp",
+    "/img/productos/IMG_3931-1.webp",
+    "/img/productos/IMG_3911.webp",
+    "/img/productos/IMG_3912.webp",
+    "/img/productos/IMG_3913.webp",
+    "/img/productos/IMG_3914.webp"
+  ],
+  "descripcion": "Falda celeste con cinturón 🤍\n• Tiro alto\n• Tela elásticada premium\n• Calce push up con bolsillos tapetes que ayudan a realzar los glúteos\n• Puedes utilizarla de 2 formas (con cinturón o sin cinturón)",
+  "tallas": [
+    "36",
+    "38",
+    "40",
+    "44",
+    "46"
+  ],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
