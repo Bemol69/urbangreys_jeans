@@ -1,8 +1,6 @@
 {
   "nombre": "Cinturones",
-  "productos": [
-    "cinturon-c-metalizado"
-  ],
+  "productos": [],
   "orden": 40,
   "visible": true
 }
