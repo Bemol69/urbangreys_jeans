@@ -7,8 +7,12 @@
     "/img/productos/IMG_5625.webp",
     "/img/productos/IMG_5624.webp"
   ],
-  "descripcion": "Cargo Jeans – Full Tendencia \n\nJeans cargo de tiro alto, con múltiples bolsillos funcionales y un diseño moderno que marca tendencia. Su calce cómodo y estilo urbano los convierte en una opción perfecta para looks con personalidad.\n\n✨ Tiro alto | Bolsillos cargo | Diseño urbano | Calce cómodo | Full tendencia",
-  "tallas": [],
+  "descripcion": "Jeans multicargo celeste 🤍\n• Tiro alto\n• Tela elásticada premium\n• Calce recto y cómodo\n• Múltiples bolsillos cargo funcionales\n• Detalles de tiras ajustables en los bolsillos",
+  "tallas": [
+    "40",
+    "42",
+    "44"
+  ],
   "etiqueta": "",
   "orden": 1000,
   "agotado": false,
