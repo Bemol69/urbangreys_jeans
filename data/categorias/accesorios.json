@@ -1,8 +1,7 @@
 {
   "nombre": "Cinturones",
   "productos": [
-    "cinturon-c-metalizado",
-    "cinturon-copihue"
+    "cinturon-c-metalizado"
   ],
   "orden": 40,
   "visible": true
