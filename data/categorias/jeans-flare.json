@@ -31,7 +31,20 @@
     "cargo-arena",
     "cargo-azul-claro-dirty",
     "flare-cargo-gris-gravi",
-    "flare-star"
+    "flare-star",
+    "flare-lineal-estlizador",
+    "flare-lineal-negro",
+    "flare-asimetrico",
+    "flare-azul-3-botones",
+    "flare-brasil-celeste-trenzado-blu",
+    "flare-cargo-gris-focalizado",
+    "flare-multicargo-celeste-36-a-46",
+    "flare-chocolate-fort3",
+    "flare-celeste-con-corte-en-v-2153",
+    "flare-snt-gris-focalizado",
+    "flare-texas",
+    "flare-costuras-desflecadas-4226a",
+    "flare-gris-con-corte-en-v-paradise"
   ],
   "orden": 100,
   "visible": true
