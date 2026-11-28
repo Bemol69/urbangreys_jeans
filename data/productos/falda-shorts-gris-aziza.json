@@ -1,0 +1,25 @@
+{
+  "nombre": "Falda shorts gris Aziza",
+  "precio": 27990,
+  "foto": "/img/productos/IMG_3916.webp",
+  "fotos": [
+    "/img/productos/IMG_3919.webp",
+    "/img/productos/IMG_3917.webp",
+    "/img/productos/IMG_3920.webp",
+    "/img/productos/IMG_3922.webp",
+    "/img/productos/IMG_3921.webp"
+  ],
+  "descripcion": "Falda short en tono gris, con diseño moderno y versátil. Combina la comodidad de un short con el estilo femenino de una falda, perfecta para crear looks cómodos y en tendencia para cualquier ocasión.",
+  "tallas": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "42",
+    "44"
+  ],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
