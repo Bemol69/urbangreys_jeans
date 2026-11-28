@@ -1,0 +1,25 @@
+{
+  "nombre": "Falda shorts con tapeta",
+  "precio": 27990,
+  "foto": "/img/productos/IMG_3881.webp",
+  "fotos": [
+    "/img/productos/IMG_3878.webp",
+    "/img/productos/IMG_3883.webp",
+    "/img/productos/IMG_3888.webp",
+    "/img/productos/IMG_3886.webp",
+    "/img/productos/IMG_3885.webp"
+  ],
+  "descripcion": "Falda Short Azul con Tapete\n\nFalda short azul con detalle de tapete que le aporta un toque moderno y femenino. Combina estilo y comodidad, ideal para lucir un look fresco, juvenil y en tendencia.",
+  "tallas": [
+    "34",
+    "36",
+    "38",
+    "40",
+    "42",
+    "44"
+  ],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
