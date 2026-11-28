@@ -1,0 +1,19 @@
+{
+  "nombre": "Wide leg celeste con costuras Emporium",
+  "precio": 34990,
+  "foto": "/img/productos/IMG_4172.webp",
+  "fotos": [
+    "/img/productos/IMG_4174.webp",
+    "/img/productos/IMG_4173.webp"
+  ],
+  "descripcion": "Wide leg celeste con costuras a los lados 🤍\n• Tiro alto\n• Tela elásticada premium\n• Calce full push up\nEl jeans que necesitas para armar outfits lindos!",
+  "tallas": [
+    "38",
+    "40",
+    "42"
+  ],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
