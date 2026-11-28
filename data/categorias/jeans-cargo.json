@@ -11,7 +11,10 @@
     "wide-leg-cargo-cielo",
     "multicargo-celeste-clasico",
     "multicargo-negro",
-    "wide-leg-cargo-arena"
+    "wide-leg-cargo-arena",
+    "cargo-flare-vintage-celeste",
+    "flare-cargo-gris-gravillado",
+    "flare-cargo-gris-focalizado"
   ],
   "orden": 30,
   "visible": true
