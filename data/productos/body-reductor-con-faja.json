@@ -5,8 +5,11 @@
   "fotos": [
     "/img/productos/IMG_3719.webp"
   ],
-  "descripcion": "",
-  "tallas": [],
+  "descripcion": "Body Reductor con Faja 4 colores\n\nBody diseñado para brindar mayor soporte y control en la zona abdominal, ayudando a definir la silueta. Su diseño combina comodidad, ajuste y un efecto moldeador ideal para lucir una figura estilizada.",
+  "tallas": [
+    "SM",
+    "ML"
+  ],
   "etiqueta": "",
   "orden": 1000,
   "agotado": false,
